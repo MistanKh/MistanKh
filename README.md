@@ -1,108 +1,32 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:0a2030,100:00ffd5&height=220&section=header&text=MISTAN&fontSize=90&fontAlignY=35&fontColor=00ffd5&desc=Cybersecurity%20Analyst%20•%20Penetration%20Tester%20•%20SOC%20Specialist&descAlignY=58&descAlign=50&descSize=16&animation=fadeIn)
-
-<div align="center">
-
-Cybersecurity Analyst & Penetration Tester — offensive security,
-threat intelligence, and custom security tooling. CEH | Security+ | eJPT.
-
-<br/>
-
-<a href="https://mistan.dev"><img src="https://img.shields.io/badge/🌐_mistan.dev-0a0a0f?style=for-the-badge&logoColor=00ffd5&labelColor=0a0a0f" /></a>&nbsp;&nbsp;
-<a href="https://cyberpath.mistan.dev"><img src="https://img.shields.io/badge/🗺️_cyberpath.mistan.dev-0a0a0f?style=for-the-badge&logoColor=00ffd5&labelColor=0a0a0f" /></a>&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/mistan-khomdram-ab056315a"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-
-</div>
-
-<br/>
-
-### Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<div align="center">
-
-<a href="https://mistan.dev">
-  <img src="./assets/mistan-dev.png" width="100%" alt="mistan.dev" />
+<a href="https://mistan.dev/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/watcher-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/watcher-light.png">
+    <img src="./assets/watcher-light.png" width="100%" alt="Mistan Khomdram · Ethical hacker and penetration tester">
+  </picture>
 </a>
 
-<br/>
+[Portfolio](https://mistan.dev/) · [Writing](https://mistan.dev/writing/) · [Résumé](https://mistan.dev/cv) · [LinkedIn](https://mistan.dev/linkedin) · [Contact card](https://mistan.dev/card/)
 
-**[mistan.dev](https://mistan.dev)**
+I test web applications and review source code from Imphal, India. Caido is my first choice for web testing, followed by Burp Suite.
 
-Terminal-themed cyberfolio — hand-coded HTML/CSS/JS with security writeups & project case studies
+I also teach guitar. I want a student to leave a lesson knowing exactly what to practise. I aim for the same clarity in a bug report so a developer can reproduce the issue and verify the fix.
 
-</div>
+### Security research
 
-</td>
-<td width="50%" valign="top">
+- [Intigriti](https://app.intigriti.com/profile/mistan) accepted a high-severity finding from my source code review.
+- On [Bugcrowd](https://bugcrowd.com/h/mistan), I’ve submitted [10+ valid reports across 5+ programs](https://bugcrowd.com/h/mistan/achievements). Lightspeed Retail and Revyz recognized me in their Halls of Fame.
 
-<div align="center">
+My [sample assessment report](https://mistan.dev/sample-report.pdf) uses a fictional publishing app to show how I document evidence, explain risk and check a fix.
 
-<a href="https://cyberpath.mistan.dev">
-  <img src="./assets/cyberpath-dev.png" width="100%" alt="cyberpath.mistan.dev" />
-</a>
+### Projects and field notes
 
-<br/>
+- **[KVM/QEMU Setup](https://github.com/MistanKh/kvm-qemu-setup)** — I’m moving my Linux setup script into a Python terminal app with a separate, testable backend.
+- **[LazyChad](https://github.com/MistanKh/LazyChad)** — My Neovim configuration suggests language servers, formatters and linters based on the file I’m editing.
+- **[Python for Cybersecurity](https://github.com/MistanKh/python-for-cybersecurity)** — Five [course exercises](https://mistan.dev/projects/python-for-cybersecurity/) helped me understand how packet readers turn raw bytes into port numbers.
+- **[CyberPath Atlas](https://cyberpath.mistan.dev/)** — I organized over 200 security resources into seven learning paths. The [SOC analyst path](https://cyberpath.mistan.dev/paths/soc-analyst) starts with Windows events.
+- **[Wazuh home lab](https://mistan.dev/projects/wazuh-home-lab/)** — [What a failed Windows sign-in can tell you](https://mistan.dev/writing/windows-event-4625/) follows one event from the Windows log to a Wazuh alert.
 
-**[cyberpath.mistan.dev](https://cyberpath.mistan.dev)**
+### Credentials
 
-Cybersecurity learning directory — Vite/React with roadmaps, domain paths, and curated resources
-
-</div>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-### Certifications
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/CEH-EC--Council-cc0000?style=flat-square&logoColor=white" />&nbsp;
-<img src="https://img.shields.io/badge/Security+-CompTIA-cc0000?style=flat-square&logo=comptia&logoColor=white" />&nbsp;
-<img src="https://img.shields.io/badge/eJPT-INE_Security-00ffd5?style=flat-square&logoColor=white" />&nbsp;
-<img src="https://img.shields.io/badge/SOC_Analyst-LetsDefend-5865f2?style=flat-square&logoColor=white" />&nbsp;
-<img src="https://img.shields.io/badge/Python_for_Cybersecurity-Infosec-3776AB?style=flat-square&logo=python&logoColor=white" />&nbsp;
-<img src="https://img.shields.io/badge/Google_Cybersecurity-4285f4?style=flat-square&logo=google&logoColor=white" />
-
-</div>
-
-<br/>
-
-### Tech Stack
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />&nbsp;
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />&nbsp;
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />&nbsp;
-<img src="https://img.shields.io/badge/Astro-FF5D01?style=flat-square&logo=astro&logoColor=white" />&nbsp;
-<img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=white" />&nbsp;
-<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" />&nbsp;
-<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" />&nbsp;
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" />&nbsp;
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
-
-</div>
-
-<br/>
-
-### GitHub Stats
-
-
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MistanKh&bg_color=0a0a0a&color=00ffd5&line=00ffd5&point=ffffff&area=true&area_color=0a2030&hide_border=true" width="95%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=MistanKh&style=flat-square&color=00ffd5&label=PROFILE+VIEWS" />
-</div>
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:00ffd5,50:0a2030,100:0a0a0a&height=100&section=footer)
+[CEH](https://aspen.eccouncil.org/verify) (ECC6281540739) · [CompTIA Security+](https://www.credly.com/badges/1ae4d688-1d12-4580-975e-c07400adc3c3) · [eJPT](https://certs.ine.com/fd84c05c-a2ba-4074-81cb-34279860eafe) · [Additional training](https://mistan.dev/#about)
